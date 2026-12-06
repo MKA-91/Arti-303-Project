@@ -1,0 +1,12 @@
+# All adjustable settings live here
+data:
+  default_path: data/raw/student-mat.csv
+  sample_path: data/sample/synthetic_students.csv
+  peers_path: data/sample/synthetic_peers.csv
+model:
+  k_min: 2
+  k_max: 6
+  random_state: 42
+  n_init: 10
+output_dir: outputs
+log_file: outputs/app.log
